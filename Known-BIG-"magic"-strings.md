@@ -1,7 +1,7 @@
 |Magic|Games|
 |-----|-----|
 |BIGF|Generals, Generals: Zero Hour, Need for Speed (which ones?)|
-|BIG4|Battle for Middle Earth, Battle for Middle Earth II, Battle for Middle Earth: Rise of the Witchking, Need for Speed Underground 2|
+|BIG4|Battle for Middle Earth, Battle for Middle Earth II, Battle for Middle Earth II: Rise of the Witchking, Need for Speed Underground 2|
 |BIGH|Dead Space|
 
 ---
