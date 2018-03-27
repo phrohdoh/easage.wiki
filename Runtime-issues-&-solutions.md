@@ -4,6 +4,8 @@ This wiki page lists runtime issues that users have encountered and, if applicab
 
 ### VCRUNTIME140.dll was not found
 
+*ticket:* https://github.com/Phrohdoh/easage/issues/44
+
 **The error message:**
 
 ```
